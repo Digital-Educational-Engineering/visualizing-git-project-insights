@@ -1,0 +1,5 @@
+COMMITID,FILEPATH,LINESADDED,LINESDELETED
+72660a18012b0658d14ca6fff67f114e42092adb,src/main/java/Main.java,100,0
+9664a62d0c72c9be5bd064363537492e3450a115,src/main/resources/view.fxml,20,5
+7b26db4ce86c8960e26f28004809c9d132ac99e8,src/main/java/Main.java,10,10
+7c160c302d8825c149286c09fe6c42640ef87912,src/main/resources/fxml/canvas.fxml,50,0

@@ -1,0 +1,15 @@
+### Mac OS ###
+.DS_Store
+
+### Data ###
+*.csv
+*.json
+*.png
+!test_data/*.csv
+
+### IDE ###
+.vscode/
+.idea/
+
+### Build ###
+__pycache__/

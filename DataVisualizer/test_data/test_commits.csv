@@ -1,0 +1,5 @@
+AUTHORDATE,AUTHOREMAIL,AUTHORNAME,COMMITID,COMMITTERDATE,COMMITTEREMAIL,COMMITTERNAME,FULLMESSAGE,PARENTCOMMITIDS,PARENTCOUNT,SHORTMESSAGE
+2021-03-01 10:00:00,author1@example.com,Author One,72660a18012b0658d14ca6fff67f114e42092adb,2021-03-01 10:00:00,author1@example.com,Author One,Initial commit,,0,Initial commit
+2021-03-02 11:00:00,author2@example.com,Author Two,9664a62d0c72c9be5bd064363537492e3450a115,2021-03-02 11:00:00,author2@example.com,Author Two,Update main layout,72660a18012b0658d14ca6fff67f114e42092adb,1,Update layout
+2021-03-03 12:00:00,author1@example.com,Author One,7b26db4ce86c8960e26f28004809c9d132ac99e8,2021-03-03 12:00:00,author1@example.com,Author One,Fix bug in parser,9664a62d0c72c9be5bd064363537492e3450a115,1,Fix bug
+2021-03-04 13:00:00,author3@example.com,Author Three,7c160c302d8825c149286c09fe6c42640ef87912,2021-03-04 13:00:00,author3@example.com,Author Three,Add FXML support,7b26db4ce86c8960e26f28004809c9d132ac99e8,1,Add FXML
